@@ -1,0 +1,9 @@
+<RCC>
+    <qresource>
+        <file>ui/main.qml</file>
+        <file>ui/Button.qml</file>
+        <file>ui/Squares.qml</file>
+        <file>ui/NotePicker.qml</file>
+        <file>ui/NativeInk.qml</file>
+    </qresource>
+</RCC>
