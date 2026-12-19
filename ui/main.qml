@@ -1,4 +1,4 @@
-// ChordSquares: learning jazz seventh chords. Pick a note and a chord
+// reChords: learning jazz seventh chords. Pick a note and a chord
 // quality, and write the notes of the four chords that hold that note: as
 // their root, third, fifth or seventh.
 import QtQuick
@@ -162,7 +162,7 @@ Rectangle {
 
     AppLoad {
         id: backend
-        applicationID: "chordsquares" // must match manifest.json
+        applicationID: "rechords" // must match manifest.json
         onMessageReceived: (type, contents) => {
             switch (type) {
             case root.msgReady: {
@@ -226,7 +226,7 @@ Rectangle {
             height: 80 * root.unit
             Text {
                 anchors { left: parent.left; verticalCenter: parent.verticalCenter }
-                text: "ChordSquares"
+                text: "reChords"
                 font.pixelSize: 44 * root.unit
                 font.bold: true
             }

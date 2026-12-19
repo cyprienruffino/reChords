@@ -1,4 +1,4 @@
-# ChordSquares
+# reChords
 
 Learning jazz seventh chords on the reMarkable Paper Pro and Paper Pro Move,
 by writing them with the pen. An [AppLoad](https://github.com/asivery/rm-appload)
@@ -28,14 +28,14 @@ dev shell (`nix develop`):
 ```sh
 # On the PC, with the tests, at the Paper Pro Move's resolution
 cmake -B build-pc -G Ninja && cmake --build build-pc && ctest --test-dir build-pc
-cmake --install build-pc --prefix dist-pc/chordsquares
-appload-run dist-pc/chordsquares          # --size pro for the Paper Pro
+cmake --install build-pc --prefix dist-pc/rechords
+appload-run dist-pc/rechords          # --size pro for the Paper Pro
 
 # On the tablet
 cmake -B build-rm -G Ninja -DCMAKE_TOOLCHAIN_FILE=$RM_TOOLCHAIN_FILE && cmake --build build-rm
-cmake --install build-rm --prefix dist/chordsquares
-rm-deploy dist/chordsquares
-rm-logs chordsquares
+cmake --install build-rm --prefix dist/rechords
+rm-deploy dist/rechords
+rm-logs rechords
 ```
 
 then tap Reload in AppLoad's menu. On a PC the mouse writes, and taps.

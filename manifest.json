@@ -1,6 +1,6 @@
 {
-    "id": "chordsquares",
-    "name": "ChordSquares",
+    "id": "rechords",
+    "name": "reChords",
     "entry": "/ui/main.qml",
     "loadsBackend": true,
     "canHaveMultipleFrontends": false,

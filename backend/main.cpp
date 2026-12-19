@@ -1,4 +1,4 @@
-// ChordSquares' backend. AppLoad starts it with its socket path as the first
+// reChords' backend. AppLoad starts it with its socket path as the first
 // argument, and its working directory set to the application directory.
 //
 // It records the pen's strokes (xochitl's native ink draws them but doesn't

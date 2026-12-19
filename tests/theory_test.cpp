@@ -34,7 +34,7 @@ static void expectColumn(const std::string &note, const char *quality, int c, co
 
 int main()
 {
-    // ChordSquares' screenshot, D half-diminished; but D as the fifth is
+    // The Android ChordSquares' screenshot, D half-diminished; but D as the fifth is
     // G#'s flat fifth
     expectColumn("D", "m7b5", 0, "D F Ab C");
     expectColumn("D", "m7b5", 1, "B D F A");
@@ -47,7 +47,7 @@ int main()
     expectColumn("F#", "7", 1, "D F# A C");
     expectColumn("Eb", "m7", 2, "Ab Cb Eb Gb");
     expectColumn("C", "mmaj7", 0, "C Eb G B");
-    // A real 7#5, which ChordSquares had as a major 7th #5
+    // A real 7#5, which the Android ChordSquares had as a major 7th #5
     expectColumn("C", "aug7", 0, "C E G# Bb");
     expectColumn("C", "aug7", 1, "Ab C E Gb");
     expectColumn("C", "aug7", 2, "Fb Ab C Ebb");
