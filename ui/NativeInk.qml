@@ -16,6 +16,11 @@
 //   }
 //   // In the AppLoad endpoint's onMessageReceived, for the backend's strokes:
 //   ink.addScreenStroke(stroke.points, stroke.eraser)
+//
+// Without the extension (or xochitl's pen types), the pen reaches the app as
+// a mouse and the fallback draws: the app must then drop the backend's
+// strokes, or each would be drawn twice. Apps check once whether `import
+// RmSdk` works, as the template's main.qml shows in a comment.
 import QtQuick
 
 Item {
