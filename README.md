@@ -20,6 +20,21 @@ root (1) to the seventh (7); the note given sits where it belongs.
   **Random** picks a puzzle.
 - Qualities: Δ7, -7 and 7, and with **More…** -Δ7, ø7, °7 and +7 (7♯5).
 
+## With reNix
+
+[reNix](https://github.com/cyprienruffino/reNix) builds and installs it, from
+its `package.nix`. In your config's flake inputs:
+
+```nix
+rechords = { url = "github:cyprienruffino/reChords"; flake = false; };
+```
+
+and in its home-manager configuration:
+
+```nix
+remarkable.appload.apps.rechords.src = inputs.rechords;
+```
+
 ## Building
 
 In the [nix-remarkable-sdk](https://github.com/cyprienruffino/nix-remarkable-sdk)
