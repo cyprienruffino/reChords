@@ -58,7 +58,7 @@ then tap Reload in AppLoad's menu. On a PC the mouse writes, and taps.
 ## How it works
 
 - `ui/`: the QML frontend, which has the game. `NativeInk.qml` lets the pen
-  write at native speed with xochitl's own ink (it needs the SDK's rm-sdk
+  write at native speed with xochitl's own ink (it needs the xochitl-helpers
   xovi extension, and falls back to the mouse elsewhere).
 - `backend/`: the backend process. It records the pen's strokes
   (`pen_strokes.h`: xochitl draws the ink but doesn't give the strokes to
