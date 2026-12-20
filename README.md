@@ -26,7 +26,7 @@ root (1) to the seventh (7); the note given sits where it belongs.
 its `package.nix`. In your config's flake inputs:
 
 ```nix
-rechords = { url = "github:cyprienruffino/reChords"; flake = false; };
+rechords = { url = "git+https://github.com/cyprienruffino/reChords?submodules=1"; flake = false; };
 ```
 
 and in its home-manager configuration:
@@ -36,6 +36,10 @@ remarkable.appload.apps.rechords.src = inputs.rechords;
 ```
 
 ## Building
+
+The helpers (native ink, the pen's strokes) are the
+[xochitl-helpers](https://github.com/cyprienruffino/xochitl-helpers) submodule:
+clone with `git clone --recursive`, or run `git submodule update --init`.
 
 In the [nix-remarkable-sdk](https://github.com/cyprienruffino/nix-remarkable-sdk)
 dev shell (`nix develop`):
@@ -57,11 +61,11 @@ then tap Reload in AppLoad's menu. On a PC the mouse writes, and taps.
 
 ## How it works
 
-- `ui/`: the QML frontend, which has the game. `NativeInk.qml` lets the pen
+- `ui/`: the QML frontend, which has the game. `NativeInk.qml` (from xochitl-helpers) lets the pen
   write at native speed with xochitl's own ink (it needs the xochitl-helpers
   xovi extension, and falls back to the mouse elsewhere).
 - `backend/`: the backend process. It records the pen's strokes
-  (`pen_strokes.h`: xochitl draws the ink but doesn't give the strokes to
+  (xochitl-helpers' `pen_strokes.h`: xochitl draws the ink but doesn't give the strokes to
   apps), reads the notes written (`handwriting/`), and spells the chords
   (`theory.cpp`).
 - `handwriting/` and `data/glyphs.dat` are

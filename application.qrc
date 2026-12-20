@@ -4,6 +4,6 @@
         <file>ui/Button.qml</file>
         <file>ui/Squares.qml</file>
         <file>ui/NotePicker.qml</file>
-        <file>ui/NativeInk.qml</file>
+        <file alias="ui/NativeInk.qml">xochitl-helpers/qml/NativeInk.qml</file>
     </qresource>
 </RCC>

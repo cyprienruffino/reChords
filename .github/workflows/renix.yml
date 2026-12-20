@@ -16,5 +16,5 @@ jobs:
     with:
       kind: appload
       name: "rechords"
-      url: "github:cyprienruffino/reChords"
+      url: "git+https://github.com/cyprienruffino/reChords?submodules=1"
     secrets: inherit
