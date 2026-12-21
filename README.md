@@ -50,8 +50,8 @@ in AppLoad's menu.
 ## Building
 
 Clone with its submodule (`git clone --recursive`), then, in the dev shell
-of [remarkable-tools](https://github.com/cyprienruffino/remarkable-tools)
-(`nix develop github:cyprienruffino/remarkable-tools`):
+of [remarkable-appload-devtools](https://github.com/cyprienruffino/remarkable-appload-devtools)
+(`nix develop github:cyprienruffino/remarkable-appload-devtools`):
 
 ```sh
 # For the PC, with the tests
