@@ -50,7 +50,7 @@ in AppLoad's menu.
 ## Building
 
 Clone with its submodule (`git clone --recursive`), then, in the dev shell
-of [renix-devtools](https://github.com/cyprienruffino/reNix-devtools)
+of [reNix-devtools](https://github.com/cyprienruffino/reNix-devtools)
 (`nix develop github:cyprienruffino/reNix-devtools`):
 
 ```sh
