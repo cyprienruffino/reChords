@@ -1,7 +1,7 @@
 // Reads handwritten chord symbols written in a box of the chord grid, or
 // single notes.
 //
-// From reScoreable (github.com/cyprienruffino/reScoreable, 3a0ee24), with
+// From reScore (github.com/cyprienruffino/reScore, 3a0ee24), with
 // readNote() added: a note alone, double flats and sharps included.
 //
 // A box holds one chord, or several: "C|G" (a tall vertical stroke between

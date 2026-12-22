@@ -81,11 +81,11 @@ On a PC, the mouse writes and taps.
 - `backend/` records the pen's strokes from the digitizer, reads the notes
   written in them (`handwriting/`), and spells the chords (`theory.cpp`).
 - The handwriting reader and its trained network (`data/glyphs.dat`) come
-  from [reScoreable](https://github.com/cyprienruffino/reScoreable)'s chord
+  from [reScore](https://github.com/cyprienruffino/reScore)'s chord
   reader, with a mode for single notes.
 - `tests/` checks every puzzle's chords and the note reader.
 
 ## Licence
 
-GPL-3.0 ([LICENSE](LICENSE)), like reScoreable, whose handwriting reader it
+GPL-3.0 ([LICENSE](LICENSE)), like reScore, whose handwriting reader it
 uses.

@@ -31,7 +31,7 @@ add_custom_target(resources ALL DEPENDS ${CMAKE_BINARY_DIR}/resources.rcc)
 # The AppLoad application directory: cmake --install <build> --prefix dist/rechords
 install(TARGETS entry DESTINATION backend)
 install(FILES manifest.json icon.png LICENSE ${CMAKE_BINARY_DIR}/resources.rcc DESTINATION .)
-# The handwritten glyphs' network, from reScoreable
+# The handwritten glyphs' network, from reScore
 install(FILES data/glyphs.dat DESTINATION backend)
 
 # Tests, on the PC: ctest --test-dir <build>

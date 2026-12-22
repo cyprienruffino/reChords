@@ -1,4 +1,4 @@
-// Checks reading notes with a stand-in classifier, as reScoreable's
+// Checks reading notes with a stand-in classifier, as reScore's
 // chordreader_test does: glyphs are small boxes, each "seen" as the classes
 // written for it.
 #include "handwriting/chordreader.h"
